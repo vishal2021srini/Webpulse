@@ -219,7 +219,7 @@ webpulse/
 
 ## Author
 
-**Vishal B S**, Team SpectoV
+**Vishal B S**,
 B.Tech Computer Science, MVJ College of Engineering, Bengaluru
 
 ## License

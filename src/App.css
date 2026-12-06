@@ -1,0 +1,276 @@
+
+
+
+[data-theme] {
+  min-height: 100vh;
+  color: var(--text-primary);
+  background: var(--page-bg);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+[data-theme] main {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+[data-theme] aside {
+  background: var(--sidebar-bg);
+  border-color: var(--border);
+}
+
+/* SIDEBAR */
+
+[data-theme] aside h1 {
+  color: var(--text-primary);
+  letter-spacing: -0.5px;
+}
+
+[data-theme] aside nav button {
+  border-radius: 12px;
+  transition: all 180ms ease;
+}
+
+[data-theme] aside nav button[aria-current="page"] {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: var(--border);
+  font-weight: 600;
+}
+
+[data-theme] aside nav button:hover {
+  background: var(--surface-secondary);
+  color: var(--accent);
+}
+
+/* HEADER */
+
+[data-theme] main > header {
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+[data-theme] main > header h2 {
+  letter-spacing: -1px;
+  color: var(--text-primary);
+}
+
+[data-theme] main > header > div:last-child > div,
+[data-theme] main > header > div:last-child > button {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--text-primary);
+  box-shadow: var(--shadow);
+}
+
+/* DASHBOARD CARDS */
+
+[data-theme] main section {
+  scroll-margin-top: 24px;
+}
+
+[data-theme] main section > div[class*="border"],
+[data-theme] main section > div > div[class*="border"] {
+  border-color: var(--border);
+}
+
+[data-theme] main section[class*="rounded-2xl"] {
+  border-color: var(--border);
+}
+
+[data-theme] main section[class*="bg-[#101622]"],
+[data-theme] main div[class*="bg-[#101622]"] {
+  background: var(--surface);
+}
+
+[data-theme] main div[class*="bg-[#0b101a]"] {
+  background: var(--surface-secondary);
+}
+
+/* METRIC CARDS */
+
+[data-theme] #network-monitor .grid > div {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+[data-theme] #network-monitor .grid > div:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+
+[data-theme] #network-monitor .grid > div > div > span,
+[data-theme] #network-monitor .grid > div > div > div {
+  color: var(--accent);
+}
+
+/* WELCOME PANEL */
+
+[data-theme] main > section:nth-of-type(3) {
+  border-color: var(--border);
+}
+
+/* PANEL TYPOGRAPHY */
+
+[data-theme] main h3 {
+  color: var(--text-primary);
+  letter-spacing: -0.3px;
+}
+
+[data-theme] main p[class*="text-slate-400"],
+[data-theme] main p[class*="text-slate-300"] {
+  color: var(--text-secondary);
+}
+
+[data-theme] main p[class*="text-slate-500"],
+[data-theme] main span[class*="text-slate-500"] {
+  color: var(--text-muted);
+}
+
+/* EMERALD ACCENT — REPLACES BLUE ACCENTS */
+
+[data-theme] [class*="bg-blue-600"] {
+  background-color: var(--accent) !important;
+}
+
+[data-theme] [class*="hover:bg-blue-500"]:hover {
+  background-color: var(--accent-hover) !important;
+}
+
+[data-theme] [class*="text-blue-400"],
+[data-theme] [class*="text-blue-300"] {
+  color: var(--accent) !important;
+}
+
+[data-theme] [class*="border-blue-500"] {
+  border-color: var(--accent) !important;
+}
+
+[data-theme] [class*="bg-blue-500/10"],
+[data-theme] [class*="bg-blue-400/10"],
+[data-theme] [class*="bg-blue-600/15"] {
+  background-color: var(--accent-soft) !important;
+}
+
+[data-theme] [class*="border-blue-400/20"],
+[data-theme] [class*="border-blue-500/20"] {
+  border-color: var(--border) !important;
+}
+
+/* PRIORITY TEST */
+
+[data-theme] main section[class*="border-blue-500"] {
+  background: var(--surface);
+  border-color: var(--border);
+}
+
+/* NETWORK GRAPH */
+
+[data-theme] #prediction-engine ~ div [class*="bg-[#0b101a]"] {
+  background: var(--surface-secondary);
+}
+
+[data-theme] [class*="bg-blue-500/80"] {
+  background: var(--accent) !important;
+}
+
+[data-theme] [class*="hover:bg-blue-400"]:hover {
+  background: var(--accent-hover) !important;
+}
+
+/* BUTTONS */
+
+[data-theme] main button {
+  transition: all 180ms ease;
+}
+
+[data-theme] main button:focus-visible,
+[data-theme] aside button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* LIGHT THEME OVERRIDES */
+
+[data-theme="light"] [class*="text-slate-100"],
+[data-theme="light"] [class*="text-slate-200"] {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="light"] [class*="text-slate-300"] {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="light"] [class*="text-slate-400"] {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="light"] [class*="text-slate-500"],
+[data-theme="light"] [class*="text-slate-600"] {
+  color: var(--text-muted) !important;
+}
+
+[data-theme="light"] [class*="border-white/"] {
+  border-color: var(--border) !important;
+}
+
+[data-theme="light"] [class*="bg-white/5"],
+[data-theme="light"] [class*="bg-white/10"] {
+  background-color: var(--surface-secondary) !important;
+}
+
+[data-theme="light"] [class*="bg-[#101622]"],
+[data-theme="light"] [class*="bg-[#0b101a]"] {
+  background-color: var(--surface) !important;
+}
+
+/* WELCOME PANEL — LIGHT */
+
+[data-theme="light"] main section[class*="bg-gradient-to-br"] {
+  background: linear-gradient(120deg, #e3f7eb, #f0faf4, #ffffff);
+  border-color: var(--border);
+}
+
+[data-theme="light"] main section[class*="bg-gradient-to-br"] h3 {
+  color: #123b29;
+}
+
+[data-theme="light"] main section[class*="bg-gradient-to-br"] p {
+  color: #52665a;
+}
+
+/* WELCOME PANEL — DARK */
+
+[data-theme="dark"] main section[class*="bg-gradient-to-br"] {
+  background: linear-gradient(120deg, #0b2a1b, #102d20, #091b13);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  [data-theme] main {
+    padding: 20px 16px;
+  }
+
+  [data-theme] main > header {
+    margin-bottom: 26px;
+  }
+
+  [data-theme] main section[class*="rounded-2xl"] {
+    border-radius: 16px;
+  }
+}
+
+/* SMOOTH THEME TRANSITIONS */
+
+[data-theme] main section,
+[data-theme] aside,
+[data-theme] button {
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
